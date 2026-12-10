@@ -55,7 +55,6 @@
       font-size: 14px;
     }
 
-    /* Header */
     .topbar {
       background: var(--bg-surface);
       border-bottom: 1px solid var(--border);
@@ -69,11 +68,7 @@
       top: 0;
       z-index: 50;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+    .brand { display: flex; align-items: center; gap: 12px; }
     .brand-logo-wrap {
       background: #ffffff;
       padding: 6px 12px;
@@ -84,12 +79,7 @@
       border: 1px solid var(--border);
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
     }
-    .brand-logo {
-      height: 36px;
-      width: auto;
-      display: block;
-      object-fit: contain;
-    }
+    .brand-logo { height: 36px; width: auto; display: block; object-fit: contain; }
     .brand-badge {
       background: linear-gradient(135deg, #059669, #0284c7);
       color: #fff;
@@ -101,10 +91,8 @@
     }
     .brand-title h1 { font-size: 16px; font-weight: 700; }
     .brand-title p { font-size: 12px; color: var(--text-secondary); }
-
     .topbar-actions { display: flex; align-items: center; gap: 10px; }
 
-    /* Navigation Tabs */
     .nav-tabs {
       background: var(--bg-surface);
       border-bottom: 1px solid var(--border);
@@ -129,10 +117,7 @@
       gap: 8px;
     }
     .tab-btn:hover { color: var(--text-primary); background: var(--bg-hover); }
-    .tab-btn.active {
-      color: var(--accent-green);
-      border-bottom-color: var(--accent-green);
-    }
+    .tab-btn.active { color: var(--accent-green); border-bottom-color: var(--accent-green); }
     .badge-module {
       font-size: 10px;
       padding: 2px 6px;
@@ -143,17 +128,11 @@
       text-transform: uppercase;
     }
 
-    /* Main Container */
-    .container {
-      max-width: 1360px;
-      margin: 0 auto;
-      padding: 20px 24px;
-    }
+    .container { max-width: 1360px; margin: 0 auto; padding: 20px 24px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; animation: fadeIn 0.2s ease; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* Buttons & Inputs */
     .btn {
       padding: 8px 14px;
       border-radius: 7px;
@@ -169,17 +148,9 @@
       gap: 6px;
     }
     .btn:hover { background: var(--bg-hover); }
-    .btn-primary {
-      background: var(--accent-green);
-      border-color: var(--accent-green);
-      color: #ffffff;
-    }
+    .btn-primary { background: var(--accent-green); border-color: var(--accent-green); color: #ffffff; }
     .btn-primary:hover { filter: brightness(1.08); }
-    .btn-blue {
-      background: var(--accent-blue-soft);
-      border-color: var(--accent-blue);
-      color: var(--accent-blue);
-    }
+    .btn-blue { background: var(--accent-blue-soft); border-color: var(--accent-blue); color: var(--accent-blue); }
     .btn-sm { padding: 5px 10px; font-size: 12px; }
 
     input, select, textarea {
@@ -191,12 +162,8 @@
       font-size: 13px;
       width: 100%;
     }
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent-blue);
-    }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent-blue); }
 
-    /* Grid & Cards */
     .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 20px; }
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 20px; }
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-bottom: 20px; }
@@ -215,39 +182,26 @@
       margin-bottom: 12px;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
+      gap: 10px;
+      flex-wrap: wrap;
     }
     .card-title { font-size: 14.5px; font-weight: 700; color: var(--text-primary); }
     .kpi-label { font-size: 11.5px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.4px; }
     .kpi-val { font-size: 22px; font-weight: 800; margin: 4px 0; color: var(--accent-green); }
     .kpi-sub { font-size: 12px; color: var(--text-muted); }
 
-    /* Pills */
-    .pill {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 99px;
-      font-size: 11px;
-      font-weight: 700;
-    }
+    .pill { display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 11px; font-weight: 700; }
     .pill-green { background: var(--accent-green-soft); color: var(--accent-green); }
     .pill-blue { background: var(--accent-blue-soft); color: var(--accent-blue); }
     .pill-amber { background: var(--accent-amber-soft); color: var(--accent-amber); }
     .pill-red { background: var(--accent-red-soft); color: var(--accent-red); }
 
-    /* Table */
     .table-wrap { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; font-size: 13px; }
     th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
-    th {
-      background: var(--bg-card);
-      color: var(--text-secondary);
-      font-weight: 700;
-      font-size: 11.5px;
-      text-transform: uppercase;
-    }
+    th { background: var(--bg-card); color: var(--text-secondary); font-weight: 700; font-size: 11.5px; text-transform: uppercase; }
     tr:hover td { background: var(--bg-hover); }
 
-    /* Workflow Steps */
     .flow-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
     .flow-step {
       background: var(--bg-card);
@@ -259,7 +213,6 @@
     .flow-step strong { display: block; font-size: 12.5px; margin-bottom: 3px; }
     .flow-step span { font-size: 11.5px; color: var(--text-secondary); }
 
-    /* Checklist */
     .chk-item {
       display: flex;
       align-items: flex-start;
@@ -270,7 +223,6 @@
     }
     .chk-item input[type="checkbox"] { width: auto; margin-top: 3px; }
 
-    /* Reserved / Future Module Placeholders */
     .placeholder-zone {
       border: 2px dashed var(--border);
       background: var(--bg-surface);
@@ -309,7 +261,20 @@
       color: var(--text-muted);
     }
 
-    /* Modal */
+    /* Estilos Módulo Análisis de Riesgos e Indicadores */
+    .risk-meter {
+      height: 8px;
+      background: var(--bg-app);
+      border-radius: 99px;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+    .risk-meter-fill { height: 100%; border-radius: 99px; transition: width 0.3s ease; }
+    .bar-row { margin-bottom: 12px; }
+    .bar-label { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 4px; }
+    .bar-track { height: 10px; background: var(--bg-app); border-radius: 99px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 99px; }
+
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -350,6 +315,7 @@
           src="LOGO%20FUNDESNAP%20LETRA%20NEGRA.png"
           alt="Logotipo FUNDESNAP"
           class="brand-logo"
+          onerror="this.parentElement.style.display='none'"
         />
       </div>
       <div class="brand-badge">FIR 2.0</div>
@@ -373,17 +339,14 @@
       📋 Seguimiento Operativo y Ambiental <span class="badge-module">Fase 2</span>
     </button>
     <button class="tab-btn" onclick="switchTab('tab-analisis', this)">
-      📊 Análisis de Registros e Indicadores <span class="badge-module">Fase 3</span>
+      📊 Análisis de Riesgos e Indicadores
     </button>
   </nav>
 
   <main class="container">
 
-    <!-- =========================================================
-         SECCIÓN 1: BASE DE CONOCIMIENTO Y REGLAMENTO FIR 2.0
-    ========================================================== -->
+    <!-- SECCIÓN 1: BASE DE CONOCIMIENTO Y REGLAMENTO FIR 2.0 -->
     <section id="tab-normativa" class="tab-panel active">
-      <!-- KPIs Normativos -->
       <div class="grid-4">
         <div class="card">
           <div class="kpi-label">Plazo y Gracia Uniforme</div>
@@ -407,7 +370,6 @@
         </div>
       </div>
 
-      <!-- Gobernanza Tripartita CEEPB -->
       <div class="card" style="margin-bottom: 20px;">
         <div class="card-header">
           <span class="card-title">Gobernanza: Comité de Evaluación y Elección de Proyectos Beneficiarios (CEEPB)</span>
@@ -435,9 +397,7 @@
         </div>
       </div>
 
-      <!-- Simulador Financiero FIR & Checklist Documental -->
       <div class="grid-2">
-        <!-- Simulador Rápido FIR -->
         <div class="card">
           <div class="card-header">
             <span class="card-title">Simulador de Condiciones FIR (Art. 7)</span>
@@ -464,7 +424,6 @@
           <div id="sim-resultado" style="background: var(--bg-card); padding: 12px; border-radius: 8px; font-size: 12.5px;"></div>
         </div>
 
-        <!-- Verificador de Requisitos Documentales (Art. 8.1 y 8.2) -->
         <div class="card">
           <div class="card-header">
             <span class="card-title">Requisitos Documentales por Tipo de Empresa</span>
@@ -477,7 +436,6 @@
         </div>
       </div>
 
-      <!-- Flujo de Procedimiento Art 8.3 -->
       <div class="card">
         <div class="card-header">
           <span class="card-title">Flujo de Evaluación, Formalización y Desembolso (Art. 8.3 y Art. 9)</span>
@@ -512,14 +470,10 @@
       </div>
     </section>
 
-    <!-- =========================================================
-         SECCIÓN 2: ADMINISTRACIÓN Y GESTIÓN DE BENEFICIARIOS
-    ========================================================== -->
+    <!-- SECCIÓN 2: ADMINISTRACIÓN Y GESTIÓN DE BENEFICIARIOS -->
     <section id="tab-beneficiarios" class="tab-panel">
-      <!-- KPIs de Cartera Activa -->
       <div class="grid-4" id="cartera-kpis"></div>
 
-      <!-- Barra de Filtros -->
       <div class="card" style="margin-bottom: 16px;">
         <div class="form-grid" style="margin-bottom: 0;">
           <div class="form-group">
@@ -559,7 +513,6 @@
         </div>
       </div>
 
-      <!-- Tabla de Beneficiarios -->
       <div class="card">
         <div class="card-header">
           <span class="card-title">Carpeta de Proyectos Beneficiarios del FIR</span>
@@ -586,9 +539,7 @@
       </div>
     </section>
 
-    <!-- =========================================================
-         SECCIÓN 3: ESPACIO RESERVADO PARA SEGUIMIENTO (FASE 2)
-    ========================================================== -->
+    <!-- SECCIÓN 3: ESPACIO RESERVADO PARA SEGUIMIENTO (FASE 2) -->
     <section id="tab-seguimiento" class="tab-panel">
       <div class="placeholder-zone">
         <div class="placeholder-header">
@@ -629,231 +580,64 @@
       </div>
     </section>
 
-    <!-- =========================================================
-         SECCIÓN 4: ESPACIO RESERVADO PARA ANÁLISIS DE REGISTROS (FASE 3)
-    ========================================================== -->
+    <!-- SECCIÓN 4: ANÁLISIS DE RIESGOS, REGISTROS E INDICADORES -->
     <section id="tab-analisis" class="tab-panel">
-  <!-- KPIs Ejecutivos de Riesgo de Cartera -->
-  <div class="grid-4" id="risk-kpis"></div>
+      <div class="grid-4" id="risk-kpis"></div>
 
-  <!-- Fila 1: Distribución por Rubro y Salud Financiera -->
-  <div class="grid-2">
-    <div class="card">
-      <div class="card-header">
-        <span class="card-title">1. Exposición de Capital por Sector y Riesgo</span>
-        <span class="pill pill-blue">Cartera Activa (Bs)</span>
-      </div>
-      <div id="chart-rubros-container"></div>
-    </div>
-
-    <div class="card">
-      <div class="card-header">
-        <span class="card-title">2. Indicadores de Sostenibilidad y Contingencia FIR</span>
-        <span class="pill pill-green">Art. 7 y Art. 14</span>
-      </div>
-      <div id="chart-indicadores-fir"></div>
-    </div>
-  </div>
-
-  <!-- Fila 2: Matriz de Evaluación de Riesgo por Proponente -->
-  <div class="card">
-    <div class="card-header">
-      <div>
-        <span class="card-title">3. Matriz Individual de Riesgo por Proponente (Financiero · Técnico · Cumplimiento)</span>
-        <p style="font-size: 12px; color: var(--text-secondary); margin-top: 2px;">
-          Cálculo automatizado según puntaje Anexo 3, respaldo de garantía, historial de reembolso y requisitos Art. 8.
-        </p>
-      </div>
-      <select id="filter-riesgo-nivel" style="width: auto; font-size: 12px;" onchange="renderAnalisisRiesgos()">
-        <option value="">Todos los niveles de riesgo</option>
-        <option value="Critico">Riesgo Crítico (Alto)</option>
-        <option value="Moderado">Riesgo Moderado (Medio)</option>
-        <option value="Bajo">Riesgo Bajo (Óptimo)</option>
-      </select>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Proponente / Proyecto</th>
-            <th>Riesgo Financiero (40%)</th>
-            <th>Riesgo Técnico/Amb. (35%)</th>
-            <th>Riesgo Cumplimiento (25%)</th>
-            <th>Índice Riesgo Global</th>
-            <th>Dictamen y Acción Reglamentaria</th>
-          </tr>
-        </thead>
-        <tbody id="tbody-riesgos"></tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-/* =====================================================================
-   MOTOR DE ANÁLISIS DE RIESGOS E INDICADORES (SECCIÓN 4)
-===================================================================== */
-function evaluarRiesgoProponente(b) {
-  const monto = Number(b.monto) || 0;
-  const pagado = Number(b.pagado) || 0;
-  const pctPagado = monto > 0 ? (pagado / monto) : 0;
-
-  // 1. Riesgo Financiero (0 = sin riesgo, 100 = riesgo máximo)
-  let rFin = (25 - (Number(b.eval.fin) || 0)) * 2.5; // Base según nota financiera Anexo 3
-  if (b.garantia === "Quirografaria") rFin += 15; // Sin garantía solidaria adicional suma riesgo
-  if (b.estado === "En Mora") rFin += 45;
-  if (b.estado === "Reprogramado") rFin += 25;
-  if (pctPagado >= 0.8 && b.estado !== "En Mora") rFin -= 15;
-  rFin = Math.min(100, Math.max(5, Math.round(rFin)));
-
-  // 2. Riesgo Técnico y Ambiental (Anexo 3 Ambiental + Social)
-  const notaTecAmb = ((Number(b.eval.amb) || 0) + (Number(b.eval.soc) || 0)) / 50; // 0 a 1
-  let rTec = Math.round((1 - notaTecAmb) * 100);
-  if (b.tipo === "Comunitaria" && notaTecAmb < 0.8) rTec += 10; // Mayor complejidad operativa asociativa
-  rTec = Math.min(100, Math.max(5, rTec));
-
-  // 3. Riesgo de Cumplimiento Legal y Administrativo (Anexo 3 Admin + Estado)
-  const notaAdmin = (Number(b.eval.admin) || 0) / 25; // 0 a 1
-  let rCum = Math.round((1 - notaAdmin) * 100);
-  if (b.estado === "En Evaluación") rCum += 20; // Carpeta pendiente de resolución/certificación
-  rCum = Math.min(100, Math.max(5, rCum));
-
-  // Índice Ponderado Global
-  const indiceGlobal = Math.round((rFin * 0.40) + (rTec * 0.35) + (rCum * 0.25));
-
-  let nivel = "Bajo";
-  let pill = "pill-green";
-  let accion = "Seguimiento estándar. Elegible para ampliación al alcanzar ≥80% reembolsado.";
-  if (indiceGlobal >= 55 || b.estado === "En Mora") {
-    nivel = "Critico";
-    pill = "pill-red";
-    accion = b.estado === "En Mora"
-      ? "Alerta Art. 14: Activar cobranza (días 1-30) / Elevar informe a CEEPB (día 31)."
-      : "Reforzar supervisión in situ WCS y exigir subsanación documental/financiera.";
-  } else if (indiceGlobal >= 30) {
-    nivel = "Moderado";
-    pill = "pill-amber";
-    accion = "Monitoreo preventivo trimestral y verificación de hitos ambientales WCS.";
-  }
-
-  return { rFin, rTec, rCum, indiceGlobal, nivel, pill, accion, pctPagado };
-}
-
-function renderAnalisisRiesgos() {
-  const filtroNivel = document.getElementById("filter-riesgo-nivel")?.value || "";
-  const evaluados = beneficiarios.map(b => ({ ...b, riesgo: evaluarRiesgoProponente(b) }));
-
-  // KPIs de Riesgo
-  const capitalTotal = evaluados.reduce((s, x) => s + Number(x.monto), 0);
-  const capitalEnRiesgo = evaluados
-    .filter(x => x.riesgo.nivel === "Critico")
-    .reduce((s, x) => s + (Number(x.monto) - Number(x.pagado || 0)), 0);
-  const riesgoPromedio = evaluados.length
-    ? (evaluados.reduce((s, x) => s + x.riesgo.indiceGlobal, 0) / evaluados.length).toFixed(1)
-    : 0;
-  const fondoContingenciaEst = evaluados.reduce((s, x) => s + (Number(x.monto) * 0.0012), 0);
-  const aporteAnualEst = evaluados.reduce((s, x) => s + (Number(x.monto) * (Number(x.aporte) / 100)), 0);
-
-  document.getElementById("risk-kpis").innerHTML = `
-    <div class="card">
-      <div class="kpi-label">Índice Riesgo Cartera</div>
-      <div class="kpi-val" style="color:${riesgoPromedio >= 50 ? 'var(--accent-red)' : riesgoPromedio >= 30 ? 'var(--accent-amber)' : 'var(--accent-green)'}">
-        ${riesgoPromedio} / 100
-      </div>
-      <div class="kpi-sub">Ponderado financiero, técnico y legal</div>
-    </div>
-    <div class="card">
-      <div class="kpi-label">Saldo en Riesgo Crítico</div>
-      <div class="kpi-val" style="color:var(--accent-red)">Bs ${capitalEnRiesgo.toLocaleString("es-BO")}</div>
-      <div class="kpi-sub">${capitalTotal ? ((capitalEnRiesgo / capitalTotal) * 100).toFixed(1) : 0}% del capital adjudicado</div>
-    </div>
-    <div class="card">
-      <div class="kpi-label">Aporte Voluntario Proyectado</div>
-      <div class="kpi-val" style="color:var(--accent-blue)">Bs ${aporteAnualEst.toLocaleString("es-BO")}</div>
-      <div class="kpi-sub">Retorno anual corriente (8% – 10%)</div>
-    </div>
-    <div class="card">
-      <div class="kpi-label">Fondo Contingencias (1.2‰)</div>
-      <div class="kpi-val">Bs ${fondoContingenciaEst.toFixed(2)}</div>
-      <div class="kpi-sub">Cobertura inicial desgravamen cartera</div>
-    </div>
-  `;
-
-  // Gráfico de barras por Rubro
-  const rubros = ["Hospedaje", "Operadora", "Transporte", "Restaurante"];
-  document.getElementById("chart-rubros-container").innerHTML = rubros.map(r => {
-    const montoRubro = evaluados.filter(x => x.rubro === r).reduce((s, x) => s + Number(x.monto), 0);
-    const pct = capitalTotal > 0 ? ((montoRubro / capitalTotal) * 100).toFixed(1) : 0;
-    return `
-      <div class="bar-row">
-        <div class="bar-label">
-          <span><strong>${r}</strong></span>
-          <span>Bs ${montoRubro.toLocaleString("es-BO")} (${pct}%)</span>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title">1. Exposición de Capital por Sector y Riesgo</span>
+            <span class="pill pill-blue">Cartera Activa (Bs)</span>
+          </div>
+          <div id="chart-rubros-container"></div>
         </div>
-        <div class="bar-track">
-          <div class="bar-fill" style="width:${pct}%; background:var(--accent-blue);"></div>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title">2. Indicadores de Sostenibilidad y Contingencia FIR</span>
+            <span class="pill pill-green">Art. 7 y Art. 14</span>
+          </div>
+          <div id="chart-indicadores-fir"></div>
         </div>
       </div>
-    `;
-  }).join("");
 
-  // Indicadores Comparativos Particular vs Comunitaria
-  const comunitarias = evaluados.filter(x => x.tipo === "Comunitaria");
-  const particulares = evaluados.filter(x => x.tipo === "Particular");
-  document.getElementById("chart-indicadores-fir").innerHTML = `
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; font-size:12.5px;">
-      <div style="background:var(--bg-card); padding:12px; border-radius:8px;">
-        <span style="color:var(--text-secondary)">Empresas Comunitarias</span>
-        <div style="font-size:18px; font-weight:800; color:var(--accent-green); margin:4px 0;">${comunitarias.length} proyectos</div>
-        <small>Capital: Bs ${comunitarias.reduce((s,x)=>s+Number(x.monto),0).toLocaleString("es-BO")}</small>
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <span class="card-title">3. Matriz Individual de Riesgo por Proponente (Financiero · Técnico · Cumplimiento)</span>
+            <p style="font-size: 12px; color: var(--text-secondary); margin-top: 2px;">
+              Cálculo automatizado según puntaje Anexo 3, respaldo de garantía, historial de reembolso y requisitos Art. 8.
+            </p>
+          </div>
+          <select id="filter-riesgo-nivel" style="width: auto; font-size: 12px;" onchange="renderAnalisisRiesgos()">
+            <option value="">Todos los niveles de riesgo</option>
+            <option value="Critico">Riesgo Crítico (Alto)</option>
+            <option value="Moderado">Riesgo Moderado (Medio)</option>
+            <option value="Bajo">Riesgo Bajo (Óptimo)</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Proponente / Proyecto</th>
+                <th>Riesgo Financiero (40%)</th>
+                <th>Riesgo Técnico/Amb. (35%)</th>
+                <th>Riesgo Cumplimiento (25%)</th>
+                <th>Índice Riesgo Global</th>
+                <th>Dictamen y Acción Reglamentaria</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-riesgos"></tbody>
+          </table>
+        </div>
       </div>
-      <div style="background:var(--bg-card); padding:12px; border-radius:8px;">
-        <span style="color:var(--text-secondary)">Empresas Particulares</span>
-        <div style="font-size:18px; font-weight:800; color:var(--accent-blue); margin:4px 0;">${particulares.length} proyectos</div>
-        <small>Capital: Bs ${particulares.reduce((s,x)=>s+Number(x.monto),0).toLocaleString("es-BO")}</small>
-      </div>
-      <div style="background:var(--bg-card); padding:12px; border-radius:8px; grid-column:span 2;">
-        <span style="color:var(--text-secondary)">Garantías Solidarias Activas (Priorización Art. 7):</span>
-        <strong> ${evaluados.filter(x => x.garantia.includes("Solidaria")).length} de ${evaluados.length} proyectos</strong>
-      </div>
-    </div>
-  `;
+    </section>
 
-  // Tabla de Riesgos por Proponente
-  const listaFiltrada = evaluados.filter(x => !filtroNivel || x.riesgo.nivel === filtroNivel);
-  document.getElementById("tbody-riesgos").innerHTML = listaFiltrada.map(b => {
-    const r = b.riesgo;
-    const colorBar = (val) => val >= 55 ? "var(--accent-red)" : val >= 30 ? "var(--accent-amber)" : "var(--accent-green)";
-    return `
-      <tr>
-        <td>
-          <strong>${b.codigo} — ${b.nombre}</strong><br/>
-          <small style="color:var(--text-secondary)">${b.tipo} · ${b.rubro} · ${b.municipio}</small>
-        </td>
-        <td>
-          <strong>${r.rFin}%</strong>
-          <div class="risk-meter"><div class="risk-meter-fill" style="width:${r.rFin}%; background:${colorBar(r.rFin)}"></div></div>
-        </td>
-        <td>
-          <strong>${r.rTec}%</strong>
-          <div class="risk-meter"><div class="risk-meter-fill" style="width:${r.rTec}%; background:${colorBar(r.rTec)}"></div></div>
-        </td>
-        <td>
-          <strong>${r.rCum}%</strong>
-          <div class="risk-meter"><div class="risk-meter-fill" style="width:${r.rCum}%; background:${colorBar(r.rCum)}"></div></div>
-        </td>
-        <td><span class="pill ${r.pill}">${r.nivel.toUpperCase()} (${r.indiceGlobal}%)</span></td>
-        <td style="max-width:280px; font-size:12px;">${r.accion}</td>
-      </tr>
-    `;
-  }).join("");
-}
+  </main>
 
-
-
-    
-  <!-- =========================================================
-       MODAL: ALTA / EDICIÓN DE PROYECTO BENEFICIARIO + MATRIZ ANEXO 3
-  ========================================================== -->
+  <!-- MODAL: ALTA / EDICIÓN DE PROYECTO BENEFICIARIO -->
   <div class="modal-backdrop" id="modal-beneficiario">
     <div class="modal">
       <div class="card-header">
@@ -937,7 +721,6 @@ function renderAnalisisRiesgos() {
           </div>
         </div>
 
-        <!-- Evaluación Anexo 3 (100%) -->
         <div style="background: var(--bg-card); padding: 14px; border-radius: 8px; margin-bottom: 14px; border: 1px solid var(--border);">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
             <strong style="font-size: 13px;">Instrumento de Evaluación Anexo 3 (Ponderación Máx. 25% por eje)</strong>
@@ -972,15 +755,11 @@ function renderAnalisisRiesgos() {
   </div>
 
   <script>
-    /* =====================================================================
-       CONFIGURACIÓN DE CONEXIÓN EXTERNA (LISTO PARA GOOGLE APPS SCRIPT)
-    ===================================================================== */
     const API_CONFIG = {
-      APPS_SCRIPT_URL: "", // Pegar aquí URL de Web App de Google Apps Script en Fase 2
+      APPS_SCRIPT_URL: "",
       STORAGE_KEY: "fundesnap_fir_v2_beneficiarios"
     };
 
-    /* Requisitos Documentales Oficiales (Art. 8.1 y 8.2) */
     const REQUISITOS_FIR = {
       particular: [
         "I. Carta de solicitud firmada por representante legal o propietario.",
@@ -1008,7 +787,6 @@ function renderAnalisisRiesgos() {
       ]
     };
 
-    /* Datos Iniciales de Referencia (Destino Rurrenabaque - Madidi - Pampas) */
     const SEED_DATA = [
       {
         id: "1",
@@ -1039,7 +817,7 @@ function renderAnalisisRiesgos() {
         aporte: 9,
         garantia: "Quirografaria",
         estado: "En Reembolso",
-        pagado: 49500, // >80% pagado: elegible para ampliación según Art. 13.e
+        pagado: 49500,
         eval: { admin: 24, amb: 21, soc: 20, fin: 23 }
       },
       {
@@ -1062,7 +840,6 @@ function renderAnalisisRiesgos() {
 
     let beneficiarios = JSON.parse(localStorage.getItem(API_CONFIG.STORAGE_KEY)) || SEED_DATA;
 
-    /* Navegación entre pestañas */
     function switchTab(tabId, btn) {
       document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
@@ -1070,14 +847,12 @@ function renderAnalisisRiesgos() {
       btn.classList.add("active");
     }
 
-    /* Alternar Tema Oscuro / Claro */
     function toggleTheme() {
       const html = document.documentElement;
       const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
       html.setAttribute("data-theme", next);
     }
 
-    /* Simulador Financiero FIR (Art. 7) */
     function calcSimulador() {
       const monto = parseFloat(document.getElementById("sim-monto").value) || 0;
       const plazo = Math.min(36, Math.max(1, parseInt(document.getElementById("sim-plazo").value) || 1));
@@ -1085,7 +860,7 @@ function renderAnalisisRiesgos() {
 
       const amortMensual = monto / plazo;
       const aporteMensualProm = (monto * tasaAnual) / 12;
-      const contingenciaInicial = monto * 0.0012; // 1.2 por mil sobre saldo insoluto
+      const contingenciaInicial = monto * 0.0012;
       const cuotaEstimadaMes3 = amortMensual + aporteMensualProm + contingenciaInicial;
 
       document.getElementById("sim-resultado").innerHTML = `
@@ -1100,7 +875,6 @@ function renderAnalisisRiesgos() {
       `;
     }
 
-    /* Checklist Documental */
     function renderDocsChecklist() {
       const tipo = document.getElementById("doc-tipo-empresa").value;
       const lista = REQUISITOS_FIR[tipo];
@@ -1113,7 +887,6 @@ function renderAnalisisRiesgos() {
       `).join("");
     }
 
-    /* Renderizado de Cartera y KPIs */
     function renderBeneficiarios() {
       const q = document.getElementById("filter-search").value.toLowerCase();
       const fRubro = document.getElementById("filter-rubro").value;
@@ -1128,7 +901,6 @@ function renderAnalisisRiesgos() {
         return matchQ && matchR && matchT && matchE;
       });
 
-      // KPIs
       const totalColocado = beneficiarios.reduce((acc, b) => acc + Number(b.monto), 0);
       const totalRecuperado = beneficiarios.reduce((acc, b) => acc + Number(b.pagado || 0), 0);
       const enMora = beneficiarios.filter(b => b.estado === "En Mora").length;
@@ -1197,7 +969,154 @@ function renderAnalisisRiesgos() {
       }).join("");
     }
 
-    /* Modal CRUD */
+    function evaluarRiesgoProponente(b) {
+      const monto = Number(b.monto) || 0;
+      const pagado = Number(b.pagado) || 0;
+      const pctPagado = monto > 0 ? (pagado / monto) : 0;
+
+      let rFin = (25 - (Number(b.eval.fin) || 0)) * 2.5;
+      if (b.garantia === "Quirografaria") rFin += 15;
+      if (b.estado === "En Mora") rFin += 45;
+      if (b.estado === "Reprogramado") rFin += 25;
+      if (pctPagado >= 0.8 && b.estado !== "En Mora") rFin -= 15;
+      rFin = Math.min(100, Math.max(5, Math.round(rFin)));
+
+      const notaTecAmb = ((Number(b.eval.amb) || 0) + (Number(b.eval.soc) || 0)) / 50;
+      let rTec = Math.round((1 - notaTecAmb) * 100);
+      if (b.tipo === "Comunitaria" && notaTecAmb < 0.8) rTec += 10;
+      rTec = Math.min(100, Math.max(5, rTec));
+
+      const notaAdmin = (Number(b.eval.admin) || 0) / 25;
+      let rCum = Math.round((1 - notaAdmin) * 100);
+      if (b.estado === "En Evaluación") rCum += 20;
+      rCum = Math.min(100, Math.max(5, rCum));
+
+      const indiceGlobal = Math.round((rFin * 0.40) + (rTec * 0.35) + (rCum * 0.25));
+
+      let nivel = "Bajo";
+      let pill = "pill-green";
+      let accion = "Seguimiento estándar. Elegible para ampliación al alcanzar ≥80% reembolsado.";
+      if (indiceGlobal >= 55 || b.estado === "En Mora") {
+        nivel = "Critico";
+        pill = "pill-red";
+        accion = b.estado === "En Mora"
+          ? "Alerta Art. 14: Activar cobranza (días 1-30) / Elevar informe a CEEPB (día 31)."
+          : "Reforzar supervisión in situ WCS y exigir subsanación documental/financiera.";
+      } else if (indiceGlobal >= 30) {
+        nivel = "Moderado";
+        pill = "pill-amber";
+        accion = "Monitoreo preventivo trimestral y verificación de hitos ambientales WCS.";
+      }
+
+      return { rFin, rTec, rCum, indiceGlobal, nivel, pill, accion };
+    }
+
+    function renderAnalisisRiesgos() {
+      const filtroNivel = document.getElementById("filter-riesgo-nivel")?.value || "";
+      const evaluados = beneficiarios.map(b => ({ ...b, riesgo: evaluarRiesgoProponente(b) }));
+
+      const capitalTotal = evaluados.reduce((s, x) => s + Number(x.monto), 0);
+      const capitalEnRiesgo = evaluados
+        .filter(x => x.riesgo.nivel === "Critico")
+        .reduce((s, x) => s + (Number(x.monto) - Number(x.pagado || 0)), 0);
+      const riesgoPromedio = evaluados.length
+        ? (evaluados.reduce((s, x) => s + x.riesgo.indiceGlobal, 0) / evaluados.length).toFixed(1)
+        : 0;
+      const fondoContingenciaEst = evaluados.reduce((s, x) => s + (Number(x.monto) * 0.0012), 0);
+      const aporteAnualEst = evaluados.reduce((s, x) => s + (Number(x.monto) * (Number(x.aporte) / 100)), 0);
+
+      document.getElementById("risk-kpis").innerHTML = `
+        <div class="card">
+          <div class="kpi-label">Índice Riesgo Cartera</div>
+          <div class="kpi-val" style="color:${riesgoPromedio >= 50 ? 'var(--accent-red)' : riesgoPromedio >= 30 ? 'var(--accent-amber)' : 'var(--accent-green)'}">
+            ${riesgoPromedio} / 100
+          </div>
+          <div class="kpi-sub">Ponderado financiero, técnico y legal</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">Saldo en Riesgo Crítico</div>
+          <div class="kpi-val" style="color:var(--accent-red)">Bs ${capitalEnRiesgo.toLocaleString("es-BO")}</div>
+          <div class="kpi-sub">${capitalTotal ? ((capitalEnRiesgo / capitalTotal) * 100).toFixed(1) : 0}% del capital adjudicado</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">Aporte Voluntario Proyectado</div>
+          <div class="kpi-val" style="color:var(--accent-blue)">Bs ${aporteAnualEst.toLocaleString("es-BO")}</div>
+          <div class="kpi-sub">Retorno anual corriente (8% – 10%)</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">Fondo Contingencias (1.2‰)</div>
+          <div class="kpi-val">Bs ${fondoContingenciaEst.toFixed(2)}</div>
+          <div class="kpi-sub">Cobertura inicial desgravamen cartera</div>
+        </div>
+      `;
+
+      const rubros = ["Hospedaje", "Operadora", "Transporte", "Restaurante"];
+      document.getElementById("chart-rubros-container").innerHTML = rubros.map(r => {
+        const montoRubro = evaluados.filter(x => x.rubro === r).reduce((s, x) => s + Number(x.monto), 0);
+        const pct = capitalTotal > 0 ? ((montoRubro / capitalTotal) * 100).toFixed(1) : 0;
+        return `
+          <div class="bar-row">
+            <div class="bar-label">
+              <span><strong>${r}</strong></span>
+              <span>Bs ${montoRubro.toLocaleString("es-BO")} (${pct}%)</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width:${pct}%; background:var(--accent-blue);"></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const comunitarias = evaluados.filter(x => x.tipo === "Comunitaria");
+      const particulares = evaluados.filter(x => x.tipo === "Particular");
+      document.getElementById("chart-indicadores-fir").innerHTML = `
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; font-size:12.5px;">
+          <div style="background:var(--bg-card); padding:12px; border-radius:8px;">
+            <span style="color:var(--text-secondary)">Empresas Comunitarias</span>
+            <div style="font-size:18px; font-weight:800; color:var(--accent-green); margin:4px 0;">${comunitarias.length} proyectos</div>
+            <small>Capital: Bs ${comunitarias.reduce((s,x)=>s+Number(x.monto),0).toLocaleString("es-BO")}</small>
+          </div>
+          <div style="background:var(--bg-card); padding:12px; border-radius:8px;">
+            <span style="color:var(--text-secondary)">Empresas Particulares</span>
+            <div style="font-size:18px; font-weight:800; color:var(--accent-blue); margin:4px 0;">${particulares.length} proyectos</div>
+            <small>Capital: Bs ${particulares.reduce((s,x)=>s+Number(x.monto),0).toLocaleString("es-BO")}</small>
+          </div>
+          <div style="background:var(--bg-card); padding:12px; border-radius:8px; grid-column:span 2;">
+            <span style="color:var(--text-secondary)">Garantías Solidarias Activas (Priorización Art. 7):</span>
+            <strong> ${evaluados.filter(x => x.garantia.includes("Solidaria")).length} de ${evaluados.length} proyectos</strong>
+          </div>
+        </div>
+      `;
+
+      const listaFiltrada = evaluados.filter(x => !filtroNivel || x.riesgo.nivel === filtroNivel);
+      document.getElementById("tbody-riesgos").innerHTML = listaFiltrada.map(b => {
+        const r = b.riesgo;
+        const colorBar = (val) => val >= 55 ? "var(--accent-red)" : val >= 30 ? "var(--accent-amber)" : "var(--accent-green)";
+        return `
+          <tr>
+            <td>
+              <strong>${b.codigo} — ${b.nombre}</strong><br/>
+              <small style="color:var(--text-secondary)">${b.tipo} · ${b.rubro} · ${b.municipio}</small>
+            </td>
+            <td>
+              <strong>${r.rFin}%</strong>
+              <div class="risk-meter"><div class="risk-meter-fill" style="width:${r.rFin}%; background:${colorBar(r.rFin)}"></div></div>
+            </td>
+            <td>
+              <strong>${r.rTec}%</strong>
+              <div class="risk-meter"><div class="risk-meter-fill" style="width:${r.rTec}%; background:${colorBar(r.rTec)}"></div></div>
+            </td>
+            <td>
+              <strong>${r.rCum}%</strong>
+              <div class="risk-meter"><div class="risk-meter-fill" style="width:${r.rCum}%; background:${colorBar(r.rCum)}"></div></div>
+            </td>
+            <td><span class="pill ${r.pill}">${r.nivel.toUpperCase()} (${r.indiceGlobal}%)</span></td>
+            <td style="max-width:280px; font-size:12px;">${r.accion}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
     function openModal() {
       document.getElementById("form-beneficiario").reset();
       document.getElementById("bf-id").value = "";
@@ -1251,6 +1170,7 @@ function renderAnalisisRiesgos() {
       localStorage.setItem(API_CONFIG.STORAGE_KEY, JSON.stringify(beneficiarios));
       closeModal();
       renderBeneficiarios();
+      renderAnalisisRiesgos();
     }
 
     function editBeneficiario(id) {
@@ -1283,6 +1203,7 @@ function renderAnalisisRiesgos() {
       beneficiarios = beneficiarios.filter(b => b.id !== id);
       localStorage.setItem(API_CONFIG.STORAGE_KEY, JSON.stringify(beneficiarios));
       renderBeneficiarios();
+      renderAnalisisRiesgos();
     }
 
     function exportJSON() {
@@ -1295,10 +1216,11 @@ function renderAnalisisRiesgos() {
       URL.revokeObjectURL(url);
     }
 
-    /* Inicialización */
+    /* Inicialización completa */
     calcSimulador();
     renderDocsChecklist();
     renderBeneficiarios();
+    renderAnalisisRiesgos();
   </script>
 </body>
 </html>
